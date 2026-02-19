@@ -1,0 +1,75 @@
+
+/* დავალება 7.18
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+
+#image {
+    margin-bottom: 30px;
+}
+
+
+#image img {
+    max-width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+div {border-color: aqua; border-width: 2px; border-style: solid;
+min-width: 300px;
+max-height: 500px;}
+
+
+.all{border-color: rgb(255, 0, 242); border-width: 2px; border-style: solid;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+} */
+
+
+
+/* დავალება 7.20 */
+
+body {
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-img-top {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+}

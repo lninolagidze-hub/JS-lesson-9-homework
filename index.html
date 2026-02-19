@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+</head>
+<body>
+
+    <!-- davaleba 7.18
+<div id="image"></div>
+
+
+
+<div class="all">
+<div id="keys"></div>
+<div id="values"></div>
+<div id="keysandvalue"></div>
+</div> -->
+
+
+<!-- დავალება 7.20 -->
+
+  <div class="card-container">
+    <div class="card" style="width: 20rem;">
+      <img id="productPhoto" src="product.png" class="card-img-top" alt="პროდუქტის ფოტო">
+      <div class="card-body">
+        <h5 class="card-title" id="productName">პროდუქტი</h5>
+        <p class="card-text" id="productStock"></p>
+        <p class="card-text">ფასი: <span id="productPrice"></span>₾</p>
+        <p class="card-text">წონა: <span id="productWeight"></span> გრამი</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const product = {
+      name: "ვაშლი",
+      weight: 150,
+      quantity: 5,
+      price: 2.5,
+      photo: "product.png",
+      onstock: function() {
+        const stockInfo = document.getElementById('productStock');
+        if (this.quantity === 0) {
+          stockInfo.textContent = 'მარაგი ამოიწურა';
+          stockInfo.classList.remove('text-success');
+          stockInfo.classList.add('text-danger');
+        } else {
+          stockInfo.textContent = `მარაგში არის ${this.quantity} პროდუქტი`;
+          stockInfo.classList.remove('text-danger');
+          stockInfo.classList.add('text-success');
+        }
+      }
+    };
+
+
+    document.getElementById('productPhoto').src = product.photo;
+    document.getElementById('productName').textContent = product.name;
+    document.getElementById('productPrice').textContent = product.price;
+    document.getElementById('productWeight').textContent = product.weight;
+    product.onstock();
+  </script>
+    
+ <script src="script.js"></script>
+
+    
+</body>
+</html>
